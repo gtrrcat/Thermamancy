@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1eee4229b61f64e44ac88c728c27430b, type: 3}
+  m_Name: Smoke_Plus
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: Evasion Plus
+  cardSprite: {fileID: -5106396533832540882, guid: d965069483447374d82d54742873d8c2, type: 3}
+  cardIcon: {fileID: 7901379565234138093, guid: 42dab29dae747314e87910315c409506, type: 3}
+  manaCost: 1
+  temperatureChange: -10
+  effects:
+  - {fileID: 11400000, guid: 57eb518236fb5c64dadc13c7136fb593, type: 2}
+  upgradedVersion: {fileID: 0}
+  isUpgraded: 1
+  description: Cheap evasion and slight cooling.

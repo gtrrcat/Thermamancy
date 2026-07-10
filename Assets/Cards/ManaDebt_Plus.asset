@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1eee4229b61f64e44ac88c728c27430b, type: 3}
+  m_Name: ManaDebt_Plus
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: Mana debt Plus
+  cardSprite: {fileID: 2152435787208944178, guid: 4dd3fc868a031444bbb81a4367ba1061, type: 3}
+  cardIcon: {fileID: 4731728214072107793, guid: bfdba8edf2e78154cb8b3e0850e0539a, type: 3}
+  manaCost: 0
+  temperatureChange: -15
+  effects:
+  - {fileID: 11400000, guid: f793080f85590ce4fb7c8453d3cdc1d1, type: 2}
+  - {fileID: 11400000, guid: 9f0fea6bebda13a4c827b4003081385e, type: 2}
+  upgradedVersion: {fileID: 0}
+  isUpgraded: 1
+  description: Large mana surge. Small future penalty.
